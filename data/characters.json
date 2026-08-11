@@ -1,0 +1,55 @@
+{
+  "showTitle": "Chintu Aur Dost",
+  "showDescription": "A daily Henglish (Hindi + English) animated story show for preschoolers, starring Chintu, Gudiya, and their talking puppy Tommy.",
+  "language": "Henglish (Hindi-English code-switched, simple vocabulary, preschool level)",
+  "episodeLengthSeconds": 240,
+  "characters": [
+    {
+      "id": "chintu",
+      "name": "Chintu",
+      "role": "Curious 5-year-old boy, main character",
+      "personality": "Energetic, curious, asks lots of 'why' questions, learns a small lesson each episode",
+      "visualDescription": "Round-faced cartoon boy, spiky black hair, big round eyes, yellow t-shirt with a red star, blue shorts, flat 2D vector style, thick clean outlines, bright saturated colors, Cocomelon-style-but-original character design",
+      "voice": {
+        "elevenLabsVoiceId": "REPLACE_WITH_VOICE_ID",
+        "styleNotes": "Bright, young boy voice, playful energy"
+      },
+      "poses": ["idle", "happy", "surprised", "talk1", "talk2", "wave"]
+    },
+    {
+      "id": "gudiya",
+      "name": "Gudiya",
+      "role": "Chintu's 3-year-old little sister",
+      "personality": "Sweet, a bit shy, loves songs and repeating words, comic relief",
+      "visualDescription": "Small cartoon girl, two black pigtails with pink bows, big round eyes, pink frock with white polka dots, flat 2D vector style, thick clean outlines, bright saturated colors, same art style as Chintu",
+      "voice": {
+        "elevenLabsVoiceId": "REPLACE_WITH_VOICE_ID",
+        "styleNotes": "Higher-pitched, sweet, toddler voice"
+      },
+      "poses": ["idle", "happy", "surprised", "talk1", "talk2", "wave"]
+    },
+    {
+      "id": "tommy",
+      "name": "Tommy",
+      "role": "The family's talking puppy",
+      "personality": "Loyal, a little mischievous, comments on the story, comic timing",
+      "visualDescription": "Small cartoon golden puppy, floppy ears, red collar with a bone tag, flat 2D vector style, thick clean outlines, bright saturated colors, same art style as Chintu and Gudiya",
+      "voice": {
+        "elevenLabsVoiceId": "REPLACE_WITH_VOICE_ID",
+        "styleNotes": "Warm, friendly, slightly goofy male voice"
+      },
+      "poses": ["idle", "happy", "surprised", "talk1", "talk2", "wave"]
+    }
+  ],
+  "backgrounds": [
+    { "id": "home_living_room", "description": "Cozy cartoon living room, colorful rug, toy shelf, big window with daylight" },
+    { "id": "backyard_garden", "description": "Bright cartoon backyard garden, flowers, small tree, blue sky, sun" },
+    { "id": "park", "description": "Cartoon neighborhood park, slide, swing, green grass, blue sky with clouds" },
+    { "id": "school_classroom", "description": "Friendly cartoon preschool classroom, colorful alphabet posters, small desks" },
+    { "id": "beach", "description": "Cartoon beach scene, sandcastle, gentle waves, sunset colors" }
+  ],
+  "musicBeds": [
+    { "id": "cheerful_loop", "file": "music/cheerful_loop.mp3", "mood": "default upbeat background" },
+    { "id": "calm_loop", "file": "music/calm_loop.mp3", "mood": "gentle / bedtime-adjacent moments" }
+  ]
+}

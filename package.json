@@ -1,0 +1,38 @@
+{
+  "name": "henglish-kids-show-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Daily-automated Henglish kids cartoon show: script -> voiceover -> rendered video -> YouTube upload",
+  "type": "module",
+  "scripts": {
+    "characters:generate": "tsx src/scripts/generateCharacterAssets.ts",
+    "story:generate": "tsx src/scripts/generateStory.ts",
+    "voiceover:generate": "tsx src/scripts/generateVoiceover.ts",
+    "render:video": "tsx src/scripts/renderVideo.ts",
+    "render:thumbnail": "tsx src/scripts/renderThumbnail.ts",
+    "youtube:auth": "tsx src/scripts/getYoutubeRefreshToken.ts",
+    "youtube:upload": "tsx src/scripts/uploadToYoutube.ts",
+    "pipeline:daily": "tsx src/scripts/runDailyPipeline.ts",
+    "remotion:preview": "remotion studio src/remotion/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@remotion/bundler": "4.0.259",
+    "@remotion/cli": "4.0.259",
+    "@remotion/renderer": "4.0.259",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "music-metadata": "^10.6.4",
+    "openai": "^4.68.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.259",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/react": "18.3.11",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
